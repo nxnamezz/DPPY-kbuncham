@@ -1,0 +1,4 @@
+first_name = "Krit"
+last_name = "Bunchamettakul"
+
+print(f"{first_name} {last_name}")
