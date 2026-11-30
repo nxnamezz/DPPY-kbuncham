@@ -1,0 +1,15 @@
+first_str = input("Enter the first number:\n")
+second_str = input("Enter the second number:\n")
+
+first_num = int(first_str)
+second_num = int(second_str)
+result = first_num * second_num
+
+print(f"{first_str} x {second_str} = {result}")
+
+if result > 0:
+    print("The result is positive.")
+elif result < 0:
+    print("The result is negative.")
+else:
+    print("The result is positive and negative.")
